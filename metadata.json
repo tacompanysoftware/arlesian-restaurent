@@ -1,0 +1,8 @@
+{
+  "name": "Arlésien — Restaurant à Jijel",
+  "description": "Arlésien à Jijel : une expérience culinaire raffinée mêlant saveurs traditionnelles et cuisine d'exception au cœur du Boulevard du 1er Novembre 1954.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
