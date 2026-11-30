@@ -126,11 +126,11 @@ export const COPY: Record<Language, SiteCopy> = {
     },
     hero: {
       locationTag: 'Jijel · 12 Boulevard du 1er Novembre 1954',
-      headlineLine1: 'L’art de recevoir.',
-      headlineLine2: 'Le plaisir de savourer.',
-      tagline: 'Une expérience culinaire unique à Jijel.',
+      headlineLine1: 'L’art de recevoir',
+      headlineLine2: 'Le plaisir de savourer',
+      tagline: 'Une expérience culinaire unique à Jijel',
       description:
-        'Découvrez un univers où les saveurs, l’élégance et l’art de la table se rencontrent.',
+        'Découvrez un univers où les saveurs, l’élégance et l’art de la table se rencontrent',
       primaryCta: 'Découvrir notre univers',
       secondaryCta: 'Nous contacter',
       scrollLabel: 'Défiler',
@@ -322,10 +322,10 @@ export const COPY: Record<Language, SiteCopy> = {
     },
     hero: {
       locationTag: 'جيجل · 12 شارع أول نوفمبر 1954',
-      headlineLine1: 'فنّ الضيافة.',
-      headlineLine2: 'متعة التذوّق.',
-      tagline: 'تجربة طهي فريدة في قلب جيجل.',
-      description: 'اكتشفوا عالماً تلتقي فيه النكهات الأصيلة بالأناقة وجمال تنسيق المائدة.',
+      headlineLine1: 'فنّ الضيافة',
+      headlineLine2: 'متعة التذوّق',
+      tagline: 'تجربة طهي فريدة في قلب جيجل',
+      description: 'اكتشفوا عالماً تلتقي فيه النكهات الأصيلة بالأناقة وجمال تنسيق المائدة',
       primaryCta: 'اكتشف عالمنا',
       secondaryCta: 'تواصل معنا',
       scrollLabel: 'تصفّح',
@@ -333,7 +333,7 @@ export const COPY: Record<Language, SiteCopy> = {
     univers: {
       eyebrow: 'عالمنا',
       title: 'مرحباً بكم في أرليزيان',
-      subtitle: 'مكانٌ أنيق، وتجربةٌ دافئة، ولحظاتٌ للمشاركة.',
+      subtitle: 'مكانٌ أنيق، وتجربةٌ دافئة، ولحظاتٌ للمشاركة',
       body: 'يدعوكم مطعم أرليزيان إلى خوض تجربة طهي تجمع بين عراقة الأطباق التقليدية ورقيّ المطبخ المعاصر، في أجواء صُمّمت بعناية للاستمتاع بكل لحظة.',
       pillars: [
         { label: 'المطبخ', value: 'أصالةٌ ورقِيّ' },
